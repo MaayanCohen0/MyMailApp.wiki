@@ -1,4 +1,3 @@
-# Android
 
 ## Login – User Authentication
 
