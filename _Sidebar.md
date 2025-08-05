@@ -29,6 +29,3 @@
 - [Docker Setup](Docker)
 
 
----
-
-*Built with ❤️ by the Mail App Team*
