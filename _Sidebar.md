@@ -13,7 +13,7 @@
 - [Inbox](Inbox)
 - [Generic Buttons](Generic-Buttons)
 - [Drafts](Drafts)
-- [Search](Search Bar)
+- [Search](Search-Bar)
 - [Spam](Spam)
 - [Sent Mails](Sent)
 - [Starred Mails](Starred)
