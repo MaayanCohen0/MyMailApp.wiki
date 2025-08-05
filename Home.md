@@ -1,6 +1,6 @@
 # 🌟 Welcome to the MyMailApp Wiki
 
-> This is the official documentation space for the **MyEmailApp** project.  
+> This is the official documentation space for the **MyMailApp** project.  
 Whether you're a developer, contributor, or just curious — you've come to the right place.
 
 ---
