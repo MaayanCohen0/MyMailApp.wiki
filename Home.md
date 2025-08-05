@@ -21,7 +21,7 @@ Whether you're a developer, contributor, or just curious — you've come to the 
 |--------------------|--------------------------------------------|
 | Frontend (Web)     | React, TailwindCSS, Axios                  |
 | Frontend (Mobile)  | Android, Java, Jetpack Compose, Room     |
-| Backend            | Node.js, Express, MongoDB                  |
+| Backend            | Node.js, C++, Express, MongoDB               |
 | DevOps             | Docker, Docker Compose                     |
 | Authentication     | JWT                                        |
 
