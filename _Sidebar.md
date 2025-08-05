@@ -10,7 +10,7 @@
 - [Getting Started](Running the Application)
 - [Signing Up](Register)
 - [Logging In](Login)
-- [Sending Emails](Sending Emails)
+- [Sending Emails](Sending-Emails)
 - [Inbox](Inbox)
 - [Search](Search Bar)
 - [Spam](Spam)
