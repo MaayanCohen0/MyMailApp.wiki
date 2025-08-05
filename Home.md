@@ -7,7 +7,7 @@ Whether you're a developer, contributor, or just curious — you've come to the 
 
 ## 📱 About the Project
 
-**MyEmailApp** is a full-stack email management system with:
+**MyMailApp** is a full-stack email management system with:
 
 - 📲 A modern **Android app** built with MVVM architecture  
 - 💻 A responsive **React** web client for accessing emails from any browser  
