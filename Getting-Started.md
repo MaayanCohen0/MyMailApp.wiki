@@ -26,6 +26,11 @@ docker-compose up --build
 ### Open your browser:
 
 ```bash
+http://localhost:<REACT_APP_FRONTEND_PORT>
+```
+
+#### Default:
+```bash
 http://localhost:3000
 ```
 
