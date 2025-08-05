@@ -7,7 +7,7 @@
 - [Architecture](Architecture)
 
 ## 👤 User Guide
-- [Getting Started](Running the Application)
+- [Getting Started](Running-the-Application)
 - [Signing Up](Register)
 - [Logging In](Login)
 - [Sending Emails](Sending-Emails)
@@ -18,8 +18,8 @@
 ## ⚙️ Settings
 - [Account Settings](Account-Settings)
 - [Notification Preferences](Notifications)
-- [Themes (Dark/Light)](Language and Dark mode)
-- [Languages](Language and Dark mode)
+- [Themes (Dark/Light)](Language-and-Dark-mode)
+- [Languages](Language-and-Dark-mode)
 
 ## 🧪 Developer Docs
 - [REST API](API)
