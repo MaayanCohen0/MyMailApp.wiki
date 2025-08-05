@@ -20,7 +20,7 @@ Whether you're a developer, contributor, or just curious — you've come to the 
 | Layer              | Tech Stack                                |
 |--------------------|--------------------------------------------|
 | Frontend (Web)     | React, TailwindCSS, Axios                  |
-| Frontend (Mobile)  | Android, Kotlin, Jetpack Compose, Room     |
+| Frontend (Mobile)  | Android, Java, Jetpack Compose, Room     |
 | Backend            | Node.js, Express, MongoDB                  |
 | DevOps             | Docker, Docker Compose                     |
 | Authentication     | JWT                                        |
