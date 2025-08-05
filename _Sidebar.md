@@ -2,30 +2,24 @@
 
 ## 🏠 Overview
 - [Home](Home)
-- [About the Project](About)
-- [Features](Features)
 - [Architecture](Architecture)
 
 ## 👤 User Guide
 - [Getting Started](Getting-Started)
 - [Signing Up](Register)
 - [Logging In](Login)
+- [Profile](Profile)
 - [Sending Emails](Sending-Emails)
 - [Inbox](Inbox)
+- [Generic Buttons](Generic-Buttons)
+- [Drafts](Drafts)
 - [Search](Search Bar)
 - [Spam](Spam)
+- [Sent Mails](Sent)
+- [Starred Mails](Starred)
+- [Trash](Trash)
+- [Labels](Labels)
 
 ## ⚙️ Settings
-- [Account Settings](Account-Settings)
-- [Notification Preferences](Notifications)
 - [Themes (Dark/Light)](Language-and-Dark-mode)
 - [Languages](Language-and-Dark-mode)
-
-## 🧪 Developer Docs
-- [REST API](API)
-- [Database Schema](Database)
-- [Authentication Flow](Auth-Flow)
-- [Deployment](Deployment)
-- [Docker Setup](Docker)
-
-
