@@ -7,7 +7,7 @@
 - [Architecture](Architecture)
 
 ## 👤 User Guide
-- [Getting Started](Running-the-Application)
+- [Getting Started](Getting-Started)
 - [Signing Up](Register)
 - [Logging In](Login)
 - [Sending Emails](Sending-Emails)
